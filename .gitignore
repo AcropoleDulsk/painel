@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.DS_Store
+*.apk
+!APLICATIVO PRONTO/*.apk
+*.aab
+*.jks
+*.keystore
+player/android/app/build/
+player/android/build/
+player/android/.gradle/
+player/.expo/
+painel/storage/player-events.json*
+.env

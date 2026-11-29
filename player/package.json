@@ -1,0 +1,43 @@
+{
+  "name": "player",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@inthepocket/react-native-service-discovery": "^0.2.11",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "~54.0.0",
+    "expo-build-properties": "~1.0.10",
+    "expo-file-system": "~19.0.24",
+    "expo-keep-awake": "~15.0.8",
+    "expo-navigation-bar": "~5.0.10",
+    "expo-network": "~8.0.8",
+    "expo-screen-orientation": "~9.0.9",
+    "expo-speech": "~14.0.8",
+    "expo-status-bar": "~3.0.9",
+    "expo-video": "~3.0.16",
+    "js-sha256": "^1.0.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-qrcode-svg": "^6.3.21",
+    "react-native-svg": "15.12.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "prettier": "^3.9.6",
+    "typescript": "~5.9.2"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "test:boot": "node --no-warnings --experimental-strip-types --test scripts/boot.test.mjs",
+    "test:connection": "node --no-warnings --experimental-strip-types --test scripts/manual-connection.test.mjs",
+    "test:polling": "node --no-warnings --experimental-strip-types --test scripts/polling.test.mjs",
+    "test:realtime": "node --no-warnings --experimental-strip-types --test scripts/event-channel.test.mjs",
+    "test:tv": "node --no-warnings --experimental-strip-types --test scripts/tv-player.test.mjs",
+    "test:performance": "node --no-warnings --experimental-strip-types --test scripts/performance.test.mjs scripts/sync-regressions.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "private": true
+}

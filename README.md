@@ -1,0 +1,68 @@
+# Painel Digital
+
+Transforma qualquer TV numa tela de recepção. Você sobe a imagem ou o vídeo no computador e ele aparece na TV.
+
+Um painel web roda no seu computador e um app Android, instalado na TV Box ou na própria TV, mostra o conteúdo. Funciona na rede local e vem com o código-fonte inteiro.
+
+## Hoje a cancela tá liberada 🚧
+
+Os outros projetos que eu dou de graça têm pedágio. Esse não tem.
+
+Eu vendia esse sistema. Agora ele é bônus: baixa, usa, instala no cliente e cobra pela instalação. Ninguém confere nada na saída.
+
+Se quiser agradecer, segue o **[@mongarde_](https://x.com/mongarde_)** no X e dá uma olhada no **[deidegraca.com.br](https://deidegraca.com.br)**: lá tem os outros projetos e o que eu vendo.
+
+---
+
+## O que ele faz
+
+- **Várias telas**, cada uma com a sua playlist de imagens e vídeos, na horizontal ou na vertical.
+- **Rascunho e publicação**: você monta com calma e só vai pra TV quando clica em publicar.
+- **Layouts com regiões e widgets**: vídeo de um lado, avisos e logo do outro.
+- **Fila e chamadas**: chama a senha na TV com voz (`A001`, nome, guichê), com histórico.
+- **Avisos** por cima do conteúdo e a sua **logo** em todas as telas.
+- **Continua tocando sem internet**: o app guarda tudo no aparelho e só troca quando a nova publicação chegou inteira.
+- **Pareamento por código** de 6 dígitos: a TV mostra o código e você aceita no painel.
+
+## Começar
+
+Precisa do [Node.js 20.9+](https://nodejs.org).
+
+```bash
+git clone https://github.com/matheusmongarde/painel.git
+cd painel
+./install.sh            # no Windows: install.bat
+cd painel && npm start  # no Windows: INICIAR_PAINEL.bat
+```
+
+Abra **http://localhost:3000**.
+
+### Na TV
+
+1. O aplicativo já vem pronto na pasta **`APLICATIVO PRONTO/`** (`Painel Digital Player.apk`), ou baixe na [página de Releases](https://github.com/matheusmongarde/painel/releases/latest). Instale na TV Box ou TV Android (permita instalar de fonte desconhecida).
+2. Deixe a TV e o computador na mesma rede.
+3. No app, escolha **localizar o Painel**: ele mostra um código de 6 dígitos.
+4. No painel, aceite o aparelho, escolha a tela, monte a playlist e publique.
+
+Não achou sozinho? Use a conexão manual com `http://IP_DO_COMPUTADOR:3000`.
+
+## ⚠️ Segurança
+
+Feito pra **rede local de confiança**. O painel **não tem login**. Não abra a porta 3000 pra internet. Se precisar acessar de fora, use VPN ou um proxy com senha. Detalhes em [SECURITY.md](SECURITY.md).
+
+## Documentação
+
+- [Comece aqui](COMECE_AQUI.md)
+- [Manual completo](docs/KORELY_DOCUMENTATION.md)
+- [Arquitetura e desenvolvimento](docs/DEVELOPER_GUIDE.md) · [Protocolo do Player](docs/PLAYER_PROTOCOL.md)
+- [Personalizar (nome, cores, ícone do app)](docs/CUSTOMIZATION.md) · [Problemas comuns](docs/TROUBLESHOOTING.md)
+
+## Estrutura
+
+- `painel/`: painel web (Next.js) com as APIs e o armazenamento local.
+- `APLICATIVO PRONTO/`: o APK do Player, pronto pra instalar.
+- `player/`: código do app Android (Expo/React Native). Pra recompilar e assinar o seu próprio APK, veja o guia de desenvolvimento.
+
+## Licença
+
+MIT. Faça o que quiser, inclusive vender a instalação.

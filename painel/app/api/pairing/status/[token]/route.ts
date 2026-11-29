@@ -1,0 +1,3 @@
+import { getDisplay, getPairing } from "@/lib/storage";
+export const runtime = "nodejs";
+export async function GET(_request: Request, context: RouteContext<"/api/pairing/status/[token]">) { const { token } = await context.params; if (!/^[a-f0-9]{48}$/.test(token)) return Response.json({ error: "Pareamento inválido." }, { status: 400 }); const pairing = await getPairing(token); if (!pairing) return Response.json({ error: "Pareamento expirado ou inexistente." }, { status: 404 }); const display = pairing.displayId ? await getDisplay(pairing.displayId) : null; return Response.json({ status: pairing.status, displayId: pairing.displayId ?? null, displayName: display?.name ?? null, bindingToken: pairing.bindingToken ?? null }, { headers: { "Cache-Control": "no-store" } }); }

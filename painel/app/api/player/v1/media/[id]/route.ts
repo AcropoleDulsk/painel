@@ -1,0 +1,3 @@
+import { readMedia } from "@/lib/storage";
+export const runtime = "nodejs";
+export async function GET(_request: Request, context: RouteContext<"/api/player/v1/media/[id]">) { const { id } = await context.params; const result = await readMedia(id); if (!result) return Response.json({ error: { code: "MEDIA_NOT_FOUND", message: "Mídia não encontrada." } }, { status: 404 }); return new Response(new Uint8Array(result.bytes), { headers: { "Content-Type": result.media.mimeType, "Content-Length": String(result.media.size), ETag: `"${result.media.sha256}"`, "Cache-Control": "public, max-age=31536000, immutable" } }); }

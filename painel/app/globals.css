@@ -1,0 +1,59 @@
+:root {
+  --pd-background: #f7f7f8;
+  --pd-surface: #fff;
+  --pd-surface-elevated: #fff;
+  --pd-surface-subtle: #f1f1f3;
+  --pd-border: #dedee3;
+  --pd-border-strong: #c9c9d0;
+  --pd-text-primary: #18181b;
+  --pd-text-secondary: #52525b;
+  --pd-text-muted: #7a7a84;
+  --pd-interactive: #2563eb;
+  --pd-interactive-hover: #1d4ed8;
+  --pd-selected: #e8eefc;
+  --pd-disabled: #a1a1aa;
+  --pd-destructive: #b42318;
+  --pd-success: #187447;
+  --pd-warning: #9a6700;
+  --pd-accent: #2563eb;
+  --pd-focus-ring: #93b4ff;
+  --pd-overlay: #09090b7a;
+  --pd-shadow: #18181b14;
+  font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+  color: var(--pd-text-primary);
+  background: var(--pd-background);
+  color-scheme: light;
+  font-synthesis: none;
+}
+:root[data-theme="dark"] {
+  --pd-background: #151619;
+  --pd-surface: #202226;
+  --pd-surface-elevated: #292b31;
+  --pd-surface-subtle: #303239;
+  --pd-border: #3b3e45;
+  --pd-border-strong: #50535c;
+  --pd-text-primary: #f2f3f5;
+  --pd-text-secondary: #c6c8cf;
+  --pd-text-muted: #969aa4;
+  --pd-interactive: #7da2ff;
+  --pd-interactive-hover: #9bb7ff;
+  --pd-selected: #33436a;
+  --pd-disabled: #676b75;
+  --pd-destructive: #ff8b82;
+  --pd-success: #6ed6a0;
+  --pd-warning: #e8b968;
+  --pd-accent: #7da2ff;
+  --pd-focus-ring: #7da2ff;
+  --pd-overlay: #050608b8;
+  --pd-shadow: #0006;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; padding: 0; margin: 0; }
+html, body { min-height: 100%; }
+body { background: var(--pd-background); color: var(--pd-text-primary); -webkit-font-smoothing: antialiased; }
+button, input, select { font: inherit; }
+button, select { cursor: pointer; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--pd-focus-ring); outline-offset: 2px; }
+button:disabled, input:disabled, select:disabled { cursor: not-allowed; }
+a { color: inherit; text-decoration: none; }
+::selection { color: var(--pd-text-primary); background: var(--pd-selected); }

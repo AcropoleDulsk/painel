@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Painel Digital Player",
+    "slug": "painel-digital-player",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.korely.paineldigitalplayer",
+      "versionCode": 3,
+      "permissions": ["android.permission.INTERNET", "android.permission.CHANGE_WIFI_MULTICAST_STATE"],
+      "adaptiveIcon": {
+        "backgroundColor": "#070B13",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      "expo-video",
+      "expo-screen-orientation",
+      "./plugins/withAndroidTvPlayer"
+    ]
+  }
+}
