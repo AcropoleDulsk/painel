@@ -50,7 +50,7 @@ Não achou sozinho? Use a conexão manual com `http://IP_DO_COMPUTADOR:3000`.
 
 ## ⚠️ Segurança
 
-Feito pra **rede local de confiança**. O painel **não tem login**. Não abra a porta 3000 pra internet. Se precisar acessar de fora, use VPN ou um proxy com senha. Detalhes em [SECURITY.md](SECURITY.md).
+Feito pra **rede local**. No próprio computador (`localhost`) o painel abre direto; **de qualquer outro aparelho da rede ele pede a senha do painel**, que aparece na janela do servidor e fica em `painel/storage/senha-do-painel.txt` (ou defina a sua em `PAINEL_SENHA`). As TVs continuam conectando sozinhas pelo pareamento, sem senha. Mesmo assim, não abra a porta 3000 pra internet: use VPN. Detalhes em [SECURITY.md](SECURITY.md).
 
 ## Documentação
 

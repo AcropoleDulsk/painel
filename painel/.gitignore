@@ -51,3 +51,4 @@ next-env.d.ts
 !/storage/library/.gitkeep
 /storage/engine.json
 /storage/engine.json.*.tmp
+/storage/senha-do-painel.txt
